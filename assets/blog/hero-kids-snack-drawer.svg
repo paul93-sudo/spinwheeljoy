@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500"><rect width="800" height="500" fill="#fdf6e3"/><text x="400" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Pick the snack</text>
+<path d="M250 290 L175.0 160.1 A150 150 0 0 1 325.0 160.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="200.0" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">GRANOLA BAR</text>
+<path d="M250 290 L325.0 160.1 A150 150 0 0 1 400.0 290.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="327.9" y="245.0" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">COOKIES</text>
+<path d="M250 290 L400.0 290.0 A150 150 0 0 1 325.0 419.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="327.9" y="335.0" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CRACKERS</text>
+<path d="M250 290 L325.0 419.9 A150 150 0 0 1 175.0 419.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PRETZELS</text>
+<path d="M250 290 L175.0 419.9 A150 150 0 0 1 100.0 290.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="172.1" y="335.0" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">FRUIT CUP</text>
+<path d="M250 290 L100.0 290.0 A150 150 0 0 1 175.0 160.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="172.1" y="245.0" text-anchor="middle" dominant-baseline="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">APPLE SLICES</text>
+<circle cx="250" cy="290" r="150" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="250" cy="290" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="250" y="296" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M234 110 L266 110 L250 144 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+<g stroke="#17243d" stroke-width="3">
+<rect x="520" y="230" width="62" height="120" rx="8" fill="#fb8581"/>
+<rect x="528" y="244" width="46" height="18" rx="4" fill="#fff"/>
+<rect x="596" y="215" width="62" height="135" rx="8" fill="#78a6ee"/>
+<rect x="604" y="229" width="46" height="18" rx="4" fill="#fff"/>
+<rect x="672" y="240" width="62" height="110" rx="8" fill="#66c4ae"/>
+<rect x="680" y="254" width="46" height="18" rx="4" fill="#fff"/>
+<rect x="500" y="340" width="260" height="90" rx="10" fill="#d9a066"/>
+<rect x="600" y="372" width="60" height="14" rx="7" fill="#fff"/>
+</g>
+<circle cx="760" cy="300" r="26" fill="#fb8581" stroke="#17243d" stroke-width="3"/>
+<path d="M760 274 Q766 258 778 254" fill="none" stroke="#17243d" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="776" cy="258" rx="14" ry="7" fill="#66c4ae" stroke="#17243d" stroke-width="2" transform="rotate(-25 776 258)"/></svg>
