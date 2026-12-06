@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fdf6e3"/>
+<text x="400" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Pick the gift for Mom</text>
+<path d="M250 290 L175.0 160.1 A150 150 0 0 1 325.0 160.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="198.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">FLOWERS</text>
+<path d="M250 290 L325.0 160.1 A150 150 0 0 1 400.0 290.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="329.7" y="244.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SPA DAY</text>
+<path d="M250 290 L400.0 290.0 A150 150 0 0 1 325.0 419.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="329.7" y="336.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BRUNCH</text>
+<path d="M250 290 L325.0 419.9 A150 150 0 0 1 175.0 419.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="382.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">JEWELRY</text>
+<path d="M250 290 L175.0 419.9 A150 150 0 0 1 100.0 290.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="170.3" y="336.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BOOK</text>
+<path d="M250 290 L100.0 290.0 A150 150 0 0 1 175.0 160.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="170.3" y="244.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PHOTOS</text>
+<circle cx="250" cy="290" r="150" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="250" cy="290" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="250" y="296" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M234 110 L266 110 L250 144 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+
+<line x1="606" y1="318" x2="588" y2="230" stroke="#66c4ae" stroke-width="5" stroke-linecap="round"/>
+<line x1="624" y1="318" x2="618" y2="208" stroke="#66c4ae" stroke-width="5" stroke-linecap="round"/>
+<line x1="644" y1="318" x2="650" y2="214" stroke="#66c4ae" stroke-width="5" stroke-linecap="round"/>
+<line x1="664" y1="318" x2="684" y2="234" stroke="#66c4ae" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="598" cy="282" rx="10" ry="24" fill="#66c4ae" transform="rotate(-28 598 282)"/>
+<ellipse cx="670" cy="278" rx="10" ry="24" fill="#66c4ae" transform="rotate(28 670 278)"/>
+<ellipse cx="579" cy="212" rx="8" ry="16" fill="#f4a0a0" transform="rotate(-18 588 210)"/><ellipse cx="597" cy="212" rx="8" ry="16" fill="#f4a0a0" transform="rotate(18 588 210)"/><ellipse cx="588" cy="208" rx="9" ry="19" fill="#fb8581"/><ellipse cx="609" cy="190" rx="8" ry="16" fill="#f4a0a0" transform="rotate(-18 618 188)"/><ellipse cx="627" cy="190" rx="8" ry="16" fill="#f4a0a0" transform="rotate(18 618 188)"/><ellipse cx="618" cy="186" rx="9" ry="19" fill="#fb8581"/><ellipse cx="641" cy="196" rx="8" ry="16" fill="#f4a0a0" transform="rotate(-18 650 194)"/><ellipse cx="659" cy="196" rx="8" ry="16" fill="#f4a0a0" transform="rotate(18 650 194)"/><ellipse cx="650" cy="192" rx="9" ry="19" fill="#fb8581"/><ellipse cx="675" cy="216" rx="8" ry="16" fill="#f4a0a0" transform="rotate(-18 684 214)"/><ellipse cx="693" cy="216" rx="8" ry="16" fill="#f4a0a0" transform="rotate(18 684 214)"/><ellipse cx="684" cy="212" rx="9" ry="19" fill="#fb8581"/>
+<path d="M588 318 L682 318 L668 442 L602 442 Z" fill="#78a6ee" stroke="#17243d" stroke-width="3"/>
+<rect x="582" y="306" width="106" height="16" rx="8" fill="#5b8fd6" stroke="#17243d" stroke-width="3"/>
+<line x1="610" y1="350" x2="660" y2="350" stroke="#fdf6e3" stroke-width="3"/>
+<line x1="614" y1="372" x2="656" y2="372" stroke="#fdf6e3" stroke-width="3"/>
+
+</svg>

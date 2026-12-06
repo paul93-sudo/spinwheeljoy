@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fdf6e3"/>
+<text x="400" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Set the cap</text>
+<path d="M250 290 L175.0 160.1 A150 150 0 0 1 325.0 160.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="198.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">$50</text>
+<path d="M250 290 L325.0 160.1 A150 150 0 0 1 400.0 290.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="329.7" y="244.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">$75</text>
+<path d="M250 290 L400.0 290.0 A150 150 0 0 1 325.0 419.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="329.7" y="336.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">$100</text>
+<path d="M250 290 L325.0 419.9 A150 150 0 0 1 175.0 419.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="382.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">$150</text>
+<path d="M250 290 L175.0 419.9 A150 150 0 0 1 100.0 290.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="170.3" y="336.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">$200</text>
+<path d="M250 290 L100.0 290.0 A150 150 0 0 1 175.0 160.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="170.3" y="244.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">$25</text>
+<circle cx="250" cy="290" r="150" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="250" cy="290" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="250" y="296" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M234 110 L266 110 L250 144 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+
+<circle cx="600" cy="222" r="24" fill="#fac56b" stroke="#17243d" stroke-width="3"/>
+<text x="600" y="230" text-anchor="middle" font-size="24" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">$</text>
+<g transform="rotate(-10 668 212)">
+<rect x="630" y="192" width="76" height="40" rx="6" fill="#ffffff" stroke="#17243d" stroke-width="3"/>
+<circle cx="640" cy="212" r="4" fill="#fdf6e3" stroke="#17243d" stroke-width="2"/>
+<text x="674" y="219" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">$50</text>
+</g>
+<line x1="636" y1="228" x2="618" y2="262" stroke="#17243d" stroke-width="2"/>
+<rect x="548" y="272" width="172" height="104" rx="14" fill="#66c4ae" stroke="#17243d" stroke-width="3"/>
+<rect x="548" y="272" width="172" height="34" rx="14" fill="#4da98f" stroke="#17243d" stroke-width="3"/>
+<line x1="548" y1="322" x2="720" y2="322" stroke="#17243d" stroke-width="2"/>
+<circle cx="694" cy="348" r="11" fill="#fac56b" stroke="#17243d" stroke-width="3"/>
+<rect x="566" y="340" width="86" height="20" rx="6" fill="#fdf6e3" stroke="#17243d" stroke-width="2"/>
+
+</svg>
