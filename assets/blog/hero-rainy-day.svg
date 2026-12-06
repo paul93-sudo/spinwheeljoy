@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fdf6e3"/>
+<text x="400" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Rain's here, now what?</text>
+<path d="M250 290 L175.0 160.1 A150 150 0 0 1 325.0 160.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="198.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BOARD GAME</text>
+<path d="M250 290 L325.0 160.1 A150 150 0 0 1 400.0 290.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="329.7" y="244.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">MOVIE</text>
+<path d="M250 290 L400.0 290.0 A150 150 0 0 1 325.0 419.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="329.7" y="336.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BAKE</text>
+<path d="M250 290 L325.0 419.9 A150 150 0 0 1 175.0 419.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="382.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CRAFT</text>
+<path d="M250 290 L175.0 419.9 A150 150 0 0 1 100.0 290.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="170.3" y="336.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">READ</text>
+<path d="M250 290 L100.0 290.0 A150 150 0 0 1 175.0 160.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="170.3" y="244.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PUZZLE</text>
+<circle cx="250" cy="290" r="150" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="250" cy="290" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="250" y="296" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M234 110 L266 110 L250 144 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+
+<!-- window -->
+<rect x="560" y="150" width="180" height="215" rx="6" fill="#a8c8e8" stroke="#17243d" stroke-width="3"/>
+<rect x="572" y="162" width="156" height="191" fill="#bcd8f0"/>
+<line x1="650" y1="162" x2="650" y2="353" stroke="#17243d" stroke-width="3"/>
+<line x1="572" y1="257" x2="728" y2="257" stroke="#17243d" stroke-width="3"/>
+<!-- rain drops running down the glass -->
+<path d="M600 185 q-6 10 0 14 q6 -4 0 -14" fill="#5b8fd6"/>
+<path d="M600 205 L600 232" stroke="#5b8fd6" stroke-width="3" stroke-linecap="round"/>
+<path d="M690 180 q-6 10 0 14 q6 -4 0 -14" fill="#5b8fd6"/>
+<path d="M690 200 L690 224" stroke="#5b8fd6" stroke-width="3" stroke-linecap="round"/>
+<path d="M625 285 q-6 10 0 14 q6 -4 0 -14" fill="#5b8fd6"/>
+<path d="M625 305 L625 330" stroke="#5b8fd6" stroke-width="3" stroke-linecap="round"/>
+<path d="M705 285 q-6 10 0 14 q6 -4 0 -14" fill="#5b8fd6"/>
+<path d="M705 305 L705 328" stroke="#5b8fd6" stroke-width="3" stroke-linecap="round"/>
+<circle cx="585" cy="240" r="4" fill="#5b8fd6"/>
+<circle cx="712" cy="240" r="4" fill="#5b8fd6"/>
+<!-- sill -->
+<rect x="548" y="365" width="204" height="14" rx="4" fill="#fff" stroke="#17243d" stroke-width="3"/>
+<!-- potted plant on the sill, in front of window bottom-left -->
+<ellipse cx="605" cy="330" rx="9" ry="26" fill="#66c4ae" transform="rotate(-24 605 330)"/>
+<ellipse cx="628" cy="326" rx="9" ry="28" fill="#4da98f" transform="rotate(20 628 326)"/>
+<ellipse cx="616" cy="318" rx="9" ry="28" fill="#66c4ae"/>
+<path d="M592 352 L640 352 L634 379 L598 379 Z" fill="#f4a77a" stroke="#17243d" stroke-width="3"/>
+<rect x="588" y="344" width="56" height="12" rx="4" fill="#e08a5a" stroke="#17243d" stroke-width="3"/>
+
+</svg>

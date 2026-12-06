@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fdf6e3"/>
+<text x="400" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Pick tonight's game</text>
+<path d="M250 290 L175.0 160.1 A150 150 0 0 1 325.0 160.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="198.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">UNO</text>
+<path d="M250 290 L325.0 160.1 A150 150 0 0 1 400.0 290.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="329.7" y="244.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SCRABBLE</text>
+<path d="M250 290 L400.0 290.0 A150 150 0 0 1 325.0 419.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="329.7" y="336.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CLUE</text>
+<path d="M250 290 L325.0 419.9 A150 150 0 0 1 175.0 419.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="250.0" y="382.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CHESS</text>
+<path d="M250 290 L175.0 419.9 A150 150 0 0 1 100.0 290.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="170.3" y="336.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CHECKERS</text>
+<path d="M250 290 L100.0 290.0 A150 150 0 0 1 175.0 160.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="170.3" y="244.0" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">MONOPOLY</text>
+<circle cx="250" cy="290" r="150" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="250" cy="290" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="250" y="296" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M234 110 L266 110 L250 144 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+
+<!-- game board -->
+<rect x="555" y="200" width="190" height="170" rx="8" fill="#fac56b" stroke="#17243d" stroke-width="3"/>
+<rect x="575" y="220" width="150" height="130" fill="#fdf6e3" stroke="#17243d" stroke-width="2"/>
+<line x1="625" y1="220" x2="625" y2="350" stroke="#17243d" stroke-width="2"/>
+<line x1="675" y1="220" x2="675" y2="350" stroke="#17243d" stroke-width="2"/>
+<line x1="575" y1="263" x2="725" y2="263" stroke="#17243d" stroke-width="2"/>
+<line x1="575" y1="307" x2="725" y2="307" stroke="#17243d" stroke-width="2"/>
+<!-- path dots on board -->
+<circle cx="600" cy="241" r="5" fill="#fb8581"/><circle cx="650" cy="241" r="5" fill="#78a6ee"/>
+<circle cx="700" cy="285" r="5" fill="#66c4ae"/><circle cx="600" cy="328" r="5" fill="#ac9be9"/>
+<!-- four player pieces (pawns) -->
+<g><circle cx="600" cy="232" r="9" fill="#fb8581" stroke="#17243d" stroke-width="2"/><path d="M591 250 L609 250 L606 240 L594 240 Z" fill="#fb8581" stroke="#17243d" stroke-width="2"/></g>
+<g><circle cx="700" cy="276" r="9" fill="#78a6ee" stroke="#17243d" stroke-width="2"/><path d="M691 294 L709 294 L706 284 L694 284 Z" fill="#78a6ee" stroke="#17243d" stroke-width="2"/></g>
+<g><circle cx="650" cy="320" r="9" fill="#66c4ae" stroke="#17243d" stroke-width="2"/><path d="M641 338 L659 338 L656 328 L644 328 Z" fill="#66c4ae" stroke="#17243d" stroke-width="2"/></g>
+<g><circle cx="700" cy="320" r="9" fill="#f4a77a" stroke="#17243d" stroke-width="2"/><path d="M691 338 L709 338 L706 328 L694 328 Z" fill="#f4a77a" stroke="#17243d" stroke-width="2"/></g>
+<!-- two dice below the board -->
+<g transform="rotate(-12 610 405)"><rect x="592" y="387" width="36" height="36" rx="6" fill="#fff" stroke="#17243d" stroke-width="3"/><circle cx="604" cy="399" r="4" fill="#17243d"/><circle cx="616" cy="411" r="4" fill="#17243d"/><circle cx="616" cy="399" r="4" fill="#17243d"/><circle cx="604" cy="411" r="4" fill="#17243d"/></g>
+<g transform="rotate(10 665 405)"><rect x="647" y="387" width="36" height="36" rx="6" fill="#fff" stroke="#17243d" stroke-width="3"/><circle cx="659" cy="399" r="4" fill="#17243d"/><circle cx="671" cy="399" r="4" fill="#17243d"/><circle cx="665" cy="405" r="4" fill="#17243d"/><circle cx="659" cy="411" r="4" fill="#17243d"/><circle cx="671" cy="411" r="4" fill="#17243d"/></g>
+
+</svg>
