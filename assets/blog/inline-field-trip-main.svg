@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400"><rect width="600" height="400" fill="#fdf6e3"/><text x="300" y="40" text-anchor="middle" font-size="26" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Pick the main</text><path d="M190 235 L70.0 235.0 A120 120 0 0 1 130.0 131.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SANDWICH</text>
+<path d="M190 235 L130.0 131.1 A120 120 0 0 1 250.0 131.1 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="163.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">WRAP</text>
+<path d="M190 235 L250.0 131.1 A120 120 0 0 1 310.0 235.0 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PASTA</text>
+<path d="M190 235 L310.0 235.0 A120 120 0 0 1 250.0 338.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">QUESADILLA</text>
+<path d="M190 235 L250.0 338.9 A120 120 0 0 1 130.0 338.9 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="307.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BAGEL</text>
+<path d="M190 235 L130.0 338.9 A120 120 0 0 1 70.0 235.0 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SOUP</text>
+<circle cx="190" cy="235" r="120" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="190" cy="235" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="190" y="241" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M174 85 L206 85 L190 119 Z" fill="#17243d" stroke="#fff" stroke-width="2"/><rect x="345" y="300" width="230" height="22" rx="10" fill="#e8c39a" stroke="#17243d" stroke-width="3"/><path d="M365 300 L435 300 L400 226 Z" fill="#f2d8a7" stroke="#17243d" stroke-width="3" stroke-linejoin="round"/><path d="M374 288 L426 288 L400 240 Z" fill="#66c4ae" stroke="#17243d" stroke-width="2.5" stroke-linejoin="round"/><path d="M400 226 L400 300" stroke="#17243d" stroke-width="2.5"/><rect x="460" y="246" width="100" height="46" rx="23" fill="#f7e3b0" stroke="#17243d" stroke-width="3"/><circle cx="552" cy="269" r="14" fill="#d98a4a" stroke="#17243d" stroke-width="2.5"/><circle cx="552" cy="269" r="6" fill="#f7e3b0" stroke="#17243d" stroke-width="2"/><line x1="486" y1="246" x2="470" y2="292" stroke="#d98a4a" stroke-width="3"/></svg>
