@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600"><rect width="900" height="600" fill="#fdf6e3"/><text x="450" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">The thing everyone forgets</text>
+<path d="M280 330 L197.5 187.1 A165 165 0 0 1 362.5 187.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="231.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PLUNGER</text>
+<path d="M280 330 L362.5 187.1 A165 165 0 0 1 445.0 330.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="365.7" y="280.5" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BULBS</text>
+<path d="M280 330 L445.0 330.0 A165 165 0 0 1 362.5 472.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="365.7" y="379.5" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CURTAIN</text>
+<path d="M280 330 L362.5 472.9 A165 165 0 0 1 197.5 472.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="429.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">MAT</text>
+<path d="M280 330 L197.5 472.9 A165 165 0 0 1 115.0 330.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="194.3" y="379.5" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BATTERIES</text>
+<path d="M280 330 L115.0 330.0 A165 165 0 0 1 197.5 187.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="194.3" y="280.5" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">TAPE</text>
+<circle cx="280" cy="330" r="165" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="280" cy="330" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="280" y="336" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M264 135 L296 135 L280 169 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+
+<rect x="690" y="180" width="150" height="130" rx="10" fill="#ffffff" stroke="#17243d" stroke-width="3"/>
+<rect x="690" y="180" width="150" height="24" rx="10" fill="#e6ebf8" stroke="#17243d" stroke-width="3"/>
+<rect x="700" y="310" width="130" height="60" rx="14" fill="#ffffff" stroke="#17243d" stroke-width="3"/>
+<path d="M700 370 L830 370 L850 420 Q855 445 830 450 L720 450 Q695 445 700 420 Z" fill="#ffffff" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="775" cy="372" rx="62" ry="12" fill="#e6ebf8" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="775" cy="372" rx="38" ry="6" fill="#bcd8f0" stroke="#17243d" stroke-width="2.5"/>
+<rect x="760" y="450" width="30" height="46" fill="#ffffff" stroke="#17243d" stroke-width="3"/>
+<rect x="745" y="496" width="90" height="16" rx="8" fill="#ffffff" stroke="#17243d" stroke-width="3"/>
+<rect x="586" y="150" width="18" height="230" rx="9" fill="#c98f4e" stroke="#17243d" stroke-width="3"/>
+<path d="M560 380 L630 380 L646 440 Q650 462 628 466 L562 466 Q540 462 544 440 Z" fill="#fb8581" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="595" cy="466" rx="42" ry="10" fill="#e56b67" stroke="#17243d" stroke-width="3"/>
+</svg>
