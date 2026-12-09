@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#f8faff"/>
+<rect x="0" y="392" width="800" height="58" fill="#b7d9a0"/>
+<rect x="0" y="392" width="800" height="6" fill="#8fbf74"/>
+<text x="400" y="46" font-family="Verdana,sans-serif" font-size="30" font-weight="bold" fill="#2b3a4a" text-anchor="middle">What goes in the duffel</text>
+<circle cx="742" cy="86" r="26" fill="#ffcd68"/>
+<line x1="774" y1="86" x2="784" y2="86" stroke="#ffcd68" stroke-width="5" stroke-linecap="round"/>
+<line x1="765" y1="109" x2="772" y2="116" stroke="#ffcd68" stroke-width="5" stroke-linecap="round"/>
+<line x1="742" y1="118" x2="742" y2="128" stroke="#ffcd68" stroke-width="5" stroke-linecap="round"/>
+<line x1="719" y1="109" x2="712" y2="116" stroke="#ffcd68" stroke-width="5" stroke-linecap="round"/>
+<line x1="710" y1="86" x2="700" y2="86" stroke="#ffcd68" stroke-width="5" stroke-linecap="round"/>
+<line x1="719" y1="63" x2="712" y2="56" stroke="#ffcd68" stroke-width="5" stroke-linecap="round"/>
+<line x1="742" y1="54" x2="742" y2="44" stroke="#ffcd68" stroke-width="5" stroke-linecap="round"/>
+<line x1="765" y1="63" x2="772" y2="56" stroke="#ffcd68" stroke-width="5" stroke-linecap="round"/>
+<rect x="412" y="368" width="12" height="24" fill="#8a6a45"/>
+<polygon points="418,264 382,332 454,332" fill="#2f7d4f"/>
+<polygon points="418,290 376,368 460,368" fill="#34a05e"/>
+<rect x="707" y="372" width="10" height="20" fill="#8a6a45"/>
+<polygon points="712,287 683,343 741,343" fill="#2f7d4f"/>
+<polygon points="712,308 677,372 747,372" fill="#34a05e"/>
+<circle cx="205" cy="258" r="148" fill="#2b3a4a"/>
+<path d="M205.0,258.0 L133.0,133.3 A144.0,144.0 0 0 1 277.0,133.3 Z" fill="#ffcd68" stroke="#ffffff" stroke-width="3"/>
+<text x="205.0" y="163.0" font-family="Verdana,sans-serif" font-size="10" font-weight="bold" fill="#2b3a4a" text-anchor="middle" dominant-baseline="middle" transform="rotate(90.0 205.0 163.0)">SLEEPING BAG</text>
+<path d="M205.0,258.0 L277.0,133.3 A144.0,144.0 0 0 1 349.0,258.0 Z" fill="#fb7f81" stroke="#ffffff" stroke-width="3"/>
+<text x="287.3" y="210.5" font-family="Verdana,sans-serif" font-size="10" font-weight="bold" fill="#2b3a4a" text-anchor="middle" dominant-baseline="middle" transform="rotate(-30.0 287.3 210.5)">CLOTHES</text>
+<path d="M205.0,258.0 L349.0,258.0 A144.0,144.0 0 0 1 277.0,382.7 Z" fill="#34c98e" stroke="#ffffff" stroke-width="3"/>
+<text x="287.3" y="305.5" font-family="Verdana,sans-serif" font-size="10" font-weight="bold" fill="#2b3a4a" text-anchor="middle" dominant-baseline="middle" transform="rotate(30.0 287.3 305.5)">TOILETRIES</text>
+<path d="M205.0,258.0 L277.0,382.7 A144.0,144.0 0 0 1 133.0,382.7 Z" fill="#38bdf8" stroke="#ffffff" stroke-width="3"/>
+<text x="205.0" y="353.0" font-family="Verdana,sans-serif" font-size="10" font-weight="bold" fill="#2b3a4a" text-anchor="middle" dominant-baseline="middle" transform="rotate(90.0 205.0 353.0)">RAIN JACKET</text>
+<path d="M205.0,258.0 L133.0,382.7 A144.0,144.0 0 0 1 61.0,258.0 Z" fill="#a78bfa" stroke="#ffffff" stroke-width="3"/>
+<text x="122.7" y="305.5" font-family="Verdana,sans-serif" font-size="10" font-weight="bold" fill="#2b3a4a" text-anchor="middle" dominant-baseline="middle" transform="rotate(-30.0 122.7 305.5)">FLASHLIGHT</text>
+<path d="M205.0,258.0 L61.0,258.0 A144.0,144.0 0 0 1 133.0,133.3 Z" fill="#f472b6" stroke="#ffffff" stroke-width="3"/>
+<text x="122.7" y="210.5" font-family="Verdana,sans-serif" font-size="10" font-weight="bold" fill="#2b3a4a" text-anchor="middle" dominant-baseline="middle" transform="rotate(30.0 122.7 210.5)">WATER BOTTLE</text>
+<polygon points="192,94 218,94 205,118" fill="#2b3a4a"/>
+<circle cx="205" cy="258" r="9" fill="#ffffff" stroke="#2b3a4a" stroke-width="3"/>
+<g transform="rotate(-18 560 268)"><rect x="492" y="246" width="136" height="44" rx="22" fill="#fb7f81" stroke="#d9556b" stroke-width="3"/><line x1="516" y1="246" x2="516" y2="290" stroke="#d9556b" stroke-width="3"/><line x1="540" y1="246" x2="540" y2="290" stroke="#d9556b" stroke-width="3"/></g>
+<path d="M440,296 L680,296 L668,392 L452,392 Z" fill="#2f5d3a" stroke="#1e3d26" stroke-width="3"/>
+<ellipse cx="560" cy="296" rx="120" ry="16" fill="#1e3d26"/>
+<path d="M508,296 q52,-34 104,0" fill="none" stroke="#1e3d26" stroke-width="6"/>
+<line x1="454" y1="349" x2="666" y2="349" stroke="#ffffff" stroke-width="3" opacity="0.5"/>
+</svg>
