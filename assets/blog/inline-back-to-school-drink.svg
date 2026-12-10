@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400"><rect width="600" height="400" fill="#fdf6e3"/><text x="300" y="40" text-anchor="middle" font-size="26" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Pick the drink</text><path d="M190 235 L130.0 131.1 A120 120 0 0 1 250.0 131.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="163.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">WATER</text>
+<path d="M190 235 L250.0 131.1 A120 120 0 0 1 310.0 235.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">JUICE BOX</text>
+<path d="M190 235 L310.0 235.0 A120 120 0 0 1 250.0 338.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">MILK</text>
+<path d="M190 235 L250.0 338.9 A120 120 0 0 1 130.0 338.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="307.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">LEMONADE</text>
+<path d="M190 235 L130.0 338.9 A120 120 0 0 1 70.0 235.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="262.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">FLAVORED</text>
+<text x="127.6" y="280.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">WATER</text>
+<path d="M190 235 L70.0 235.0 A120 120 0 0 1 130.0 131.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="190.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SPORTS</text>
+<text x="127.6" y="208.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">DRINK</text>
+<circle cx="190" cy="235" r="120" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="190" cy="235" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="190" y="241" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M174 85 L206 85 L190 119 Z" fill="#17243d" stroke="#fff" stroke-width="2"/><rect x="400" y="170" width="60" height="20" rx="6" fill="#78a6ee" stroke="#17243d" stroke-width="3"/><rect x="392" y="190" width="76" height="130" rx="14" fill="#bcd8f0" stroke="#17243d" stroke-width="3"/><rect x="392" y="240" width="76" height="34" rx="6" fill="#78a6ee" stroke="#17243d" stroke-width="3"/><text x="430" y="262" text-anchor="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#fff">WATER</text><rect x="500" y="210" width="66" height="110" rx="6" fill="#e56b67" stroke="#17243d" stroke-width="3"/><path d="M500 210 L566 210 L566 226 L500 226 Z" fill="#fac56b" stroke="#17243d" stroke-width="3"/><path d="M540 210 L566 168" fill="none" stroke="#fb8581" stroke-width="7" stroke-linecap="round"/><circle cx="533" cy="265" r="14" fill="#fac56b" stroke="#17243d" stroke-width="2.5"/></svg>
