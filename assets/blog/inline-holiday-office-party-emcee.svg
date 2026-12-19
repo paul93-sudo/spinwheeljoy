@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400"><rect width="600" height="400" fill="#fdf6e3"/><text x="300" y="40" text-anchor="middle" font-size="26" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Who runs the games</text>
+<path d="M190 235 L130.0 131.1 A120 120 0 0 1 250.0 131.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="163.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">MAYA</text>
+<path d="M190 235 L250.0 131.1 A120 120 0 0 1 310.0 235.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">JUNE</text>
+<path d="M190 235 L310.0 235.0 A120 120 0 0 1 250.0 338.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CARLOS</text>
+<path d="M190 235 L250.0 338.9 A120 120 0 0 1 130.0 338.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="307.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PRIYA</text>
+<path d="M190 235 L130.0 338.9 A120 120 0 0 1 70.0 235.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SAM</text>
+<path d="M190 235 L70.0 235.0 A120 120 0 0 1 130.0 131.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">LEO</text>
+<circle cx="190" cy="235" r="120" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="190" cy="235" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="190" y="241" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M174 85 L206 85 L190 119 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+<rect x="445" y="140" width="50" height="92" rx="25" fill="#78a6ee" stroke="#17243d" stroke-width="3"/>
+<line x1="449" y1="164" x2="491" y2="164" stroke="#17243d" stroke-width="2.5"/>
+<line x1="449" y1="182" x2="491" y2="182" stroke="#17243d" stroke-width="2.5"/>
+<line x1="449" y1="200" x2="491" y2="200" stroke="#17243d" stroke-width="2.5"/>
+<rect x="464" y="232" width="12" height="82" fill="#17243d"/>
+<path d="M420 330 L520 330 L504 314 L436 314 Z" fill="#17243d" stroke="#17243d" stroke-width="2" stroke-linejoin="round"/>
+<text x="470" y="368" text-anchor="middle" font-size="15" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">YOU ARE ON</text></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400"><rect width="600" height="400" fill="#fdf6e3"/><text x="300" y="40" text-anchor="middle" font-size="26" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Set the swap rules first</text>
+<path d="M190 235 L130.0 131.1 A120 120 0 0 1 250.0 131.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="163.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">STEAL 1</text>
+<path d="M190 235 L250.0 131.1 A120 120 0 0 1 310.0 235.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">NO STEAL</text>
+<path d="M190 235 L310.0 235.0 A120 120 0 0 1 250.0 338.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="9" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">UNWRAP 1ST</text>
+<path d="M190 235 L250.0 338.9 A120 120 0 0 1 130.0 338.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="307.0" text-anchor="middle" dominant-baseline="middle" font-size="9" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PICK AGAIN</text>
+<path d="M190 235 L130.0 338.9 A120 120 0 0 1 70.0 235.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">KEEP IT</text>
+<path d="M190 235 L70.0 235.0 A120 120 0 0 1 130.0 131.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">STEAL 2</text>
+<circle cx="190" cy="235" r="120" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="190" cy="235" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="190" y="241" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M174 85 L206 85 L190 119 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+<ellipse cx="381" cy="202" rx="20" ry="11" fill="#fac56b" stroke="#17243d" stroke-width="2.5" transform="rotate(-28 381 202)"/>
+<ellipse cx="415" cy="202" rx="20" ry="11" fill="#fac56b" stroke="#17243d" stroke-width="2.5" transform="rotate(28 415 202)"/>
+<circle cx="398" cy="208" r="9" fill="#fac56b" stroke="#17243d" stroke-width="2.5"/>
+<rect x="348" y="210" width="100" height="18" rx="4" fill="#d94f4b" stroke="#17243d" stroke-width="3"/>
+<rect x="352" y="228" width="92" height="66" rx="4" fill="#e56b67" stroke="#17243d" stroke-width="3"/>
+<rect x="391" y="210" width="14" height="84" fill="#fac56b" stroke="#17243d" stroke-width="2"/>
+<rect x="352" y="258" width="92" height="12" fill="#fac56b" stroke="#17243d" stroke-width="2"/>
+<ellipse cx="525" cy="202" rx="20" ry="11" fill="#fac56b" stroke="#17243d" stroke-width="2.5" transform="rotate(-28 525 202)"/>
+<ellipse cx="559" cy="202" rx="20" ry="11" fill="#fac56b" stroke="#17243d" stroke-width="2.5" transform="rotate(28 559 202)"/>
+<circle cx="542" cy="208" r="9" fill="#fac56b" stroke="#17243d" stroke-width="2.5"/>
+<rect x="492" y="210" width="100" height="18" rx="4" fill="#4fb39a" stroke="#17243d" stroke-width="3"/>
+<rect x="496" y="228" width="92" height="66" rx="4" fill="#66c4ae" stroke="#17243d" stroke-width="3"/>
+<rect x="535" y="210" width="14" height="84" fill="#fac56b" stroke="#17243d" stroke-width="2"/>
+<rect x="496" y="258" width="92" height="12" fill="#fac56b" stroke="#17243d" stroke-width="2"/>
+<line x1="345" y1="312" x2="595" y2="312" stroke="#17243d" stroke-width="3" stroke-linecap="round"/>
+<path d="M408 200 Q470 132 542 180" fill="none" stroke="#17243d" stroke-width="4" stroke-linecap="round"/>
+<path d="M546 184 L524 170 L531 193 Z" fill="#17243d"/></svg>

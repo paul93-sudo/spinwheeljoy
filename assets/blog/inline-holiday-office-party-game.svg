@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400"><rect width="600" height="400" fill="#fdf6e3"/><text x="300" y="40" text-anchor="middle" font-size="26" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Pick the game first</text>
+<path d="M190 235 L130.0 131.1 A120 120 0 0 1 250.0 131.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="163.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BINGO</text>
+<path d="M190 235 L250.0 131.1 A120 120 0 0 1 310.0 235.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CHARADES</text>
+<path d="M190 235 L310.0 235.0 A120 120 0 0 1 250.0 338.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="252.4" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">KARAOKE</text>
+<path d="M190 235 L250.0 338.9 A120 120 0 0 1 130.0 338.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="190.0" y="307.0" text-anchor="middle" dominant-baseline="middle" font-size="9" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SCAVENGER</text>
+<path d="M190 235 L130.0 338.9 A120 120 0 0 1 70.0 235.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="271.0" text-anchor="middle" dominant-baseline="middle" font-size="9" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">TWO TRUTHS</text>
+<path d="M190 235 L70.0 235.0 A120 120 0 0 1 130.0 131.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="127.6" y="199.0" text-anchor="middle" dominant-baseline="middle" font-size="10" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">TRIVIA</text>
+<circle cx="190" cy="235" r="120" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="190" cy="235" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="190" y="241" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M174 85 L206 85 L190 119 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+<text x="460" y="128" text-anchor="middle" font-size="16" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">BINGO CARD</text>
+<rect x="365" y="142" width="192" height="192" rx="10" fill="#ffffff" stroke="#17243d" stroke-width="3"/>
+<line x1="429" y1="142" x2="429" y2="334" stroke="#17243d" stroke-width="2.5"/>
+<line x1="365" y1="206" x2="557" y2="206" stroke="#17243d" stroke-width="2.5"/>
+<line x1="493" y1="142" x2="493" y2="334" stroke="#17243d" stroke-width="2.5"/>
+<line x1="365" y1="270" x2="557" y2="270" stroke="#17243d" stroke-width="2.5"/>
+<text x="397" y="180" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">12</text>
+<text x="461" y="180" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">34</text>
+<text x="525" y="180" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">7</text>
+<text x="397" y="244" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">25</text>
+<circle cx="461" cy="238" r="24" fill="none" stroke="#e56b67" stroke-width="4"/>
+<text x="461" y="244" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">41</text>
+<text x="525" y="244" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">18</text>
+<text x="397" y="308" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">52</text>
+<text x="461" y="308" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">9</text>
+<text x="525" y="308" text-anchor="middle" font-size="17" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">30</text></svg>
