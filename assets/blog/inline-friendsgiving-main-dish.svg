@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600"><rect width="900" height="600" fill="#fdf6e3"/><text x="450" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">The main dish draw</text><path d="M280 330 L197.5 187.1 A165 165 0 0 1 362.5 187.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="230.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">TURKEY</text>
+<path d="M280 330 L362.5 187.1 A165 165 0 0 1 445.0 330.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="280.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">HAM</text>
+<path d="M280 330 L445.0 330.0 A165 165 0 0 1 362.5 472.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">ROAST</text>
+<path d="M280 330 L362.5 472.9 A165 165 0 0 1 197.5 472.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="430.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">DUCK</text>
+<path d="M280 330 L197.5 472.9 A165 165 0 0 1 115.0 330.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="193.4" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PORK LOIN</text>
+<path d="M280 330 L115.0 330.0 A165 165 0 0 1 197.5 187.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="193.4" y="280.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">VEGGIE ROAST</text>
+<circle cx="280" cy="330" r="165" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="280" cy="330" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="280" y="335" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M264 135 L296 135 L280 169 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+<ellipse cx="700" cy="552" rx="180" ry="20" fill="#eadfc6"/>
+<rect x="580" y="180" width="290" height="360" rx="10" fill="#e6ebf8" stroke="#17243d" stroke-width="3"/>
+<rect x="580" y="180" width="290" height="52" rx="10" fill="#fff" stroke="#17243d" stroke-width="3"/>
+<circle cx="620" cy="206" r="10" fill="#fb8581" stroke="#17243d" stroke-width="2.5"/>
+<circle cx="652" cy="206" r="10" fill="#fac56b" stroke="#17243d" stroke-width="2.5"/>
+<rect x="600" y="248" width="250" height="126" rx="8" fill="#17243d" stroke="#17243d" stroke-width="3"/>
+<line x1="616" y1="296" x2="834" y2="296" stroke="#c0c8d8" stroke-width="3"/>
+<line x1="616" y1="330" x2="834" y2="330" stroke="#c0c8d8" stroke-width="3"/>
+<rect x="572" y="392" width="306" height="22" rx="6" fill="#fff" stroke="#17243d" stroke-width="3"/>
+<rect x="572" y="414" width="306" height="12" rx="6" fill="#dfe3ee" stroke="#17243d" stroke-width="2.5"/>
+<rect x="615" y="380" width="230" height="16" rx="5" fill="#c0c8d8" stroke="#17243d" stroke-width="2.5"/>
+<ellipse cx="682" cy="360" rx="18" ry="9" fill="#b06a2c" stroke="#17243d" stroke-width="2.5" transform="rotate(-25 682 360)"/>
+<ellipse cx="778" cy="360" rx="18" ry="9" fill="#b06a2c" stroke="#17243d" stroke-width="2.5" transform="rotate(25 778 360)"/>
+<ellipse cx="730" cy="352" rx="60" ry="28" fill="#b06a2c" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="730" cy="344" rx="38" ry="16" fill="#c98a4b" stroke="#17243d" stroke-width="2"/>
+<path d="M702 318 Q692 302 702 288 Q712 274 702 260" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.95"/>
+<path d="M758 318 Q748 304 758 290 Q768 278 758 266" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.95"/>
+<rect x="600" y="540" width="22" height="14" fill="#17243d"/>
+<rect x="828" y="540" width="22" height="14" fill="#17243d"/>
+</svg>

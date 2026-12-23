@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600"><rect width="900" height="600" fill="#fdf6e3"/><text x="450" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Spin for drinks and ice</text><path d="M280 330 L197.5 187.1 A165 165 0 0 1 362.5 187.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="222.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SPARKLING</text>
+<text x="280.0" y="240.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">WATER</text>
+<path d="M280 330 L362.5 187.1 A165 165 0 0 1 445.0 330.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="280.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SODA</text>
+<path d="M280 330 L445.0 330.0 A165 165 0 0 1 362.5 472.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">WINE</text>
+<path d="M280 330 L362.5 472.9 A165 165 0 0 1 197.5 472.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="430.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">LEMONADE</text>
+<path d="M280 330 L197.5 472.9 A165 165 0 0 1 115.0 330.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="193.4" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">ICED TEA</text>
+<path d="M280 330 L115.0 330.0 A165 165 0 0 1 197.5 187.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="193.4" y="280.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">COFFEE</text>
+<circle cx="280" cy="330" r="165" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="280" cy="330" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="280" y="335" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M264 135 L296 135 L280 169 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+<ellipse cx="700" cy="540" rx="180" ry="20" fill="#eadfc6"/>
+<rect x="540" y="330" width="220" height="170" rx="12" fill="#78a6ee" stroke="#17243d" stroke-width="3"/>
+<rect x="530" y="296" width="240" height="40" rx="10" fill="#fff" stroke="#17243d" stroke-width="3"/>
+<rect x="620" y="282" width="60" height="16" rx="8" fill="#c0c8d8" stroke="#17243d" stroke-width="2.5"/>
+<rect x="570" y="400" width="160" height="56" rx="8" fill="#a9c4f5" stroke="#17243d" stroke-width="2.5"/>
+<text x="650" y="436" text-anchor="middle" font-size="20" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">COOLER</text>
+<rect x="500" y="440" width="96" height="72" rx="10" fill="#cfe8f7" stroke="#17243d" stroke-width="3" transform="rotate(-8 548 476)"/>
+<text x="548" y="480" text-anchor="middle" font-size="20" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d" transform="rotate(-8 548 476)">ICE</text>
+<rect x="596" y="452" width="96" height="72" rx="10" fill="#cfe8f7" stroke="#17243d" stroke-width="3" transform="rotate(7 644 488)"/>
+<text x="644" y="492" text-anchor="middle" font-size="20" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d" transform="rotate(7 644 488)">ICE</text>
+<path d="M792 500 L792 420 Q792 404 806 400 L806 384 L814 384 L814 400 Q828 404 828 420 L828 500 Z" fill="#fb8581" stroke="#17243d" stroke-width="3"/>
+<rect x="806" y="372" width="16" height="14" rx="3" fill="#17243d"/>
+<rect x="792" y="440" width="36" height="30" fill="#fff" stroke="#17243d" stroke-width="2"/>
+<text x="810" y="460" text-anchor="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SODA</text>
+<path d="M842 500 L842 420 Q842 404 856 400 L856 384 L864 384 L864 400 Q878 404 878 420 L878 500 Z" fill="#66c4ae" stroke="#17243d" stroke-width="3"/>
+<rect x="856" y="372" width="16" height="14" rx="3" fill="#17243d"/>
+<rect x="842" y="440" width="36" height="30" fill="#fff" stroke="#17243d" stroke-width="2"/>
+<text x="860" y="460" text-anchor="middle" font-size="11" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SODA</text>
+</svg>

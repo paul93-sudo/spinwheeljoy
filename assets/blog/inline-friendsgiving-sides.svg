@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600"><rect width="900" height="600" fill="#fdf6e3"/><text x="450" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">One spin per side</text><path d="M280 330 L362.5 472.9 A165 165 0 0 1 197.5 472.9 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="422.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">MASHED</text>
+<text x="280.0" y="440.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">POTATOES</text>
+<path d="M280 330 L197.5 472.9 A165 165 0 0 1 115.0 330.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="193.4" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">STUFFING</text>
+<path d="M280 330 L115.0 330.0 A165 165 0 0 1 197.5 187.1 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="193.4" y="280.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">GREEN BEANS</text>
+<path d="M280 330 L197.5 187.1 A165 165 0 0 1 362.5 187.1 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="222.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">MAC AND</text>
+<text x="280.0" y="240.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CHEESE</text>
+<path d="M280 330 L362.5 187.1 A165 165 0 0 1 445.0 330.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="272.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CRANBERRY</text>
+<text x="366.6" y="290.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SAUCE</text>
+<path d="M280 330 L445.0 330.0 A165 165 0 0 1 362.5 472.9 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">ROLLS</text>
+<circle cx="280" cy="330" r="165" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="280" cy="330" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="280" y="335" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M264 135 L296 135 L280 169 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+<ellipse cx="690" cy="540" rx="190" ry="20" fill="#eadfc6"/>
+<rect x="520" y="440" width="340" height="70" rx="8" fill="#8a5a2b" stroke="#17243d" stroke-width="3"/>
+<path d="M560 400 A52 52 0 0 0 664 400 Z" fill="#78a6ee" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="612" cy="400" rx="52" ry="12" fill="#a9c4f5" stroke="#17243d" stroke-width="2.5"/>
+<path d="M580 398 Q590 372 612 374 Q634 372 644 398 Z" fill="#fff8e7" stroke="#17243d" stroke-width="2.5"/>
+<path d="M596 384 Q612 378 628 384" fill="none" stroke="#e8d9b0" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M668 400 A52 52 0 0 0 772 400 Z" fill="#66c4ae" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="720" cy="400" rx="52" ry="12" fill="#8fd0bd" stroke="#17243d" stroke-width="2.5"/>
+<path d="M688 398 Q698 372 720 374 Q742 372 752 398 Z" fill="#a0662c" stroke="#17243d" stroke-width="2.5"/>
+<circle cx="706" cy="384" r="4" fill="#66c4ae" stroke="#17243d" stroke-width="1.5"/>
+<circle cx="726" cy="380" r="4" fill="#66c4ae" stroke="#17243d" stroke-width="1.5"/>
+<circle cx="736" cy="388" r="4" fill="#66c4ae" stroke="#17243d" stroke-width="1.5"/>
+<path d="M776 400 A52 52 0 0 0 880 400 Z" fill="#fb8581" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="828" cy="400" rx="52" ry="12" fill="#fca9a6" stroke="#17243d" stroke-width="2.5"/>
+<rect x="800" y="356" width="12" height="48" rx="6" fill="#4e9b47" stroke="#17243d" stroke-width="2" transform="rotate(-14 806 380)"/>
+<rect x="820" y="352" width="12" height="52" rx="6" fill="#5cb85c" stroke="#17243d" stroke-width="2"/>
+<rect x="840" y="356" width="12" height="48" rx="6" fill="#4e9b47" stroke="#17243d" stroke-width="2" transform="rotate(14 846 380)"/>
+<text x="612" y="478" text-anchor="middle" font-size="14" font-weight="800" font-family="system-ui,sans-serif" fill="#fdf6e3">MASHED</text>
+<text x="720" y="478" text-anchor="middle" font-size="14" font-weight="800" font-family="system-ui,sans-serif" fill="#fdf6e3">STUFFING</text>
+<text x="828" y="478" text-anchor="middle" font-size="14" font-weight="800" font-family="system-ui,sans-serif" fill="#fdf6e3">BEANS</text>
+</svg>

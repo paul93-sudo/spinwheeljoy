@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600"><rect width="900" height="600" fill="#fdf6e3"/><text x="450" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Dessert, baked or bought</text><path d="M280 330 L197.5 187.1 A165 165 0 0 1 362.5 187.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="230.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">PUMPKIN PIE</text>
+<path d="M280 330 L362.5 187.1 A165 165 0 0 1 445.0 330.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="280.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">APPLE PIE</text>
+<path d="M280 330 L445.0 330.0 A165 165 0 0 1 362.5 472.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="366.6" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">CAKE</text>
+<path d="M280 330 L362.5 472.9 A165 165 0 0 1 197.5 472.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="430.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">COOKIES</text>
+<path d="M280 330 L197.5 472.9 A165 165 0 0 1 115.0 330.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="193.4" y="380.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BROWNIES</text>
+<path d="M280 330 L115.0 330.0 A165 165 0 0 1 197.5 187.1 Z" fill="#f4a77a" stroke="#fff" stroke-width="3"/>
+<text x="193.4" y="280.0" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">ICE CREAM</text>
+<circle cx="280" cy="330" r="165" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="280" cy="330" r="34" fill="#fff" stroke="#e6ebf8" stroke-width="3"/>
+<text x="280" y="335" text-anchor="middle" font-size="15" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">SPIN</text>
+<path d="M264 135 L296 135 L280 169 Z" fill="#17243d" stroke="#fff" stroke-width="2"/>
+<ellipse cx="700" cy="540" rx="180" ry="20" fill="#eadfc6"/>
+<ellipse cx="680" cy="500" rx="72" ry="12" fill="#e6ebf8" stroke="#17243d" stroke-width="3"/>
+<rect x="668" y="448" width="24" height="46" fill="#e6ebf8" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="680" cy="436" rx="138" ry="18" fill="#fff" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="680" cy="402" rx="118" ry="32" fill="#c97b2e" stroke="#17243d" stroke-width="3"/>
+<ellipse cx="680" cy="398" rx="100" ry="26" fill="#e8a04c" stroke="#17243d" stroke-width="2.5"/>
+<path d="M610 390 Q630 382 652 388" fill="none" stroke="#c97b2e" stroke-width="2" stroke-linecap="round"/>
+<path d="M612 406 Q634 412 656 406" fill="none" stroke="#c97b2e" stroke-width="2" stroke-linecap="round"/>
+<path d="M680 398 L776 384 L776 414 Z" fill="#fdf6e3" stroke="#17243d" stroke-width="2.5"/>
+<ellipse cx="845" cy="508" rx="48" ry="12" fill="#fff" stroke="#17243d" stroke-width="2.5"/>
+<path d="M807 500 L847 468 L887 500 Z" fill="#e8a04c" stroke="#17243d" stroke-width="2.5"/>
+<path d="M807 500 L887 500" stroke="#c97b2e" stroke-width="6" stroke-linecap="round"/>
+<path d="M847 468 L847 500" stroke="#c97b2e" stroke-width="2"/>
+<ellipse cx="847" cy="464" rx="15" ry="8" fill="#fff8e7" stroke="#17243d" stroke-width="2"/>
+<path d="M842 458 Q847 450 852 458" fill="#fff8e7" stroke="#17243d" stroke-width="2" stroke-linejoin="round"/>
+</svg>
