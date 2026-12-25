@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600"><rect width="900" height="600" fill="#fdf6e3"/>
+<text x="450" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">The twenty-minute sprint and the break</text><path d="M280 330 L197.5 187.1 A165 165 0 0 1 362.5 187.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="227.7" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">BREAK</text>
+<path d="M280 330 L362.5 187.1 A165 165 0 0 1 445.0 330.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="368.6" y="278.9" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SNACK</text>
+<path d="M280 330 L445.0 330.0 A165 165 0 0 1 362.5 472.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="368.6" y="381.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">OUTSIDE</text>
+<path d="M280 330 L362.5 472.9 A165 165 0 0 1 197.5 472.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="280.0" y="432.3" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">DANCE</text>
+<path d="M280 330 L197.5 472.9 A165 165 0 0 1 115.0 330.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="191.4" y="381.1" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">READ</text>
+<path d="M280 330 L115.0 330.0 A165 165 0 0 1 197.5 187.1 Z" fill="#f6a5c0" stroke="#fff" stroke-width="3"/>
+<text x="191.4" y="278.8" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">GAME</text>
+<path d="M265 135 L295 135 L280 169" fill="#e4572e"/>
+<circle cx="280" cy="131" r="6" fill="#e4572e"/>
+<circle cx="280" cy="330" r="18" fill="#17243d"/>
+<circle cx="280" cy="330" r="7" fill="#fdf6e3"/>
+<rect x="274" y="495" width="12" height="30" fill="#17243d"/>
+<rect x="220" y="523" width="120" height="10" rx="5" fill="#17243d"/>
+<circle cx="640" cy="300" r="95" fill="#ffffff" stroke="#17243d" stroke-width="6"/>
+<circle cx="640" cy="300" r="8" fill="#17243d"/>
+<line x1="640" y1="300" x2="688" y2="330" stroke="#17243d" stroke-width="8" stroke-linecap="round"/>
+<line x1="640" y1="300" x2="668" y2="372" stroke="#17243d" stroke-width="6" stroke-linecap="round"/>
+<circle cx="640" cy="212" r="5" fill="#e4572e"/><circle cx="728" cy="300" r="5" fill="#e4572e"/>
+<circle cx="640" cy="388" r="5" fill="#e4572e"/><circle cx="552" cy="300" r="5" fill="#e4572e"/>
+<text x="640" y="480" text-anchor="middle" font-size="24" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">4:20</text>
+
+<circle cx="800" cy="200" r="8" fill="#17243d"/>
+<path d="M800 208 Q860 330 800 452" stroke="#e4572e" stroke-width="6" fill="none"/>
+<rect x="792" y="196" width="16" height="34" rx="8" fill="#fac56b"/>
+<rect x="792" y="440" width="16" height="34" rx="8" fill="#fac56b"/>
+
+</svg>

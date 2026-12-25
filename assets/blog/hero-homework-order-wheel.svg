@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#fdf6e3"/>
+<text x="600" y="52" text-anchor="middle" font-size="34" font-weight="850" font-family="system-ui,sans-serif" fill="#17243d">Pick which subject goes first</text><path d="M330 350 L247.5 207.1 A165 165 0 0 1 412.5 207.1 Z" fill="#fac56b" stroke="#fff" stroke-width="3"/>
+<text x="330.0" y="247.7" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">MATH</text>
+<path d="M330 350 L412.5 207.1 A165 165 0 0 1 495.0 350.0 Z" fill="#fb8581" stroke="#fff" stroke-width="3"/>
+<text x="418.6" y="298.9" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">READING</text>
+<path d="M330 350 L495.0 350.0 A165 165 0 0 1 412.5 492.9 Z" fill="#ac9be9" stroke="#fff" stroke-width="3"/>
+<text x="418.6" y="401.1" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SPELLING</text>
+<path d="M330 350 L412.5 492.9 A165 165 0 0 1 247.5 492.9 Z" fill="#66c4ae" stroke="#fff" stroke-width="3"/>
+<text x="330.0" y="452.3" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">SCIENCE</text>
+<path d="M330 350 L247.5 492.9 A165 165 0 0 1 165.0 350.0 Z" fill="#78a6ee" stroke="#fff" stroke-width="3"/>
+<text x="241.4" y="401.1" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">WRITING</text>
+<path d="M330 350 L165.0 350.0 A165 165 0 0 1 247.5 207.1 Z" fill="#f6a5c0" stroke="#fff" stroke-width="3"/>
+<text x="241.4" y="298.8" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" fill="#17243d">ART</text>
+<path d="M315 155 L345 155 L330 189" fill="#e4572e"/>
+<circle cx="330" cy="151" r="6" fill="#e4572e"/>
+<circle cx="330" cy="350" r="18" fill="#17243d"/>
+<circle cx="330" cy="350" r="7" fill="#fdf6e3"/>
+<rect x="324" y="515" width="12" height="30" fill="#17243d"/>
+<rect x="270" y="543" width="120" height="10" rx="5" fill="#17243d"/>
+<rect x="700" y="430" width="380" height="18" rx="6" fill="#b07a45"/>
+<rect x="720" y="448" width="16" height="110" fill="#8a5a2b"/>
+<rect x="1044" y="448" width="16" height="110" fill="#8a5a2b"/>
+<rect x="760" y="380" width="90" height="50" rx="4" fill="#ffffff" stroke="#d8cfc0" stroke-width="2"/>
+<rect x="850" y="380" width="90" height="50" rx="4" fill="#ffffff" stroke="#d8cfc0" stroke-width="2"/>
+<line x1="772" y1="396" x2="838" y2="396" stroke="#9db4d4" stroke-width="3"/>
+<line x1="772" y1="410" x2="838" y2="410" stroke="#9db4d4" stroke-width="3"/>
+<line x1="862" y1="396" x2="928" y2="396" stroke="#9db4d4" stroke-width="3"/>
+<line x1="862" y1="410" x2="928" y2="410" stroke="#9db4d4" stroke-width="3"/>
+<rect x="960" y="392" width="70" height="38" rx="6" fill="#fb8581"/>
+<rect x="972" y="400" width="46" height="8" rx="4" fill="#ffffff"/>
+<rect x="972" y="414" width="30" height="6" rx="3" fill="#ffffff"/>
+
+<g>
+<circle cx="830" cy="300" r="33" fill="#f2c9a0"/>
+<path d="M797 294 a33 33 0 0 1 66 0 l0 -9 a33 21 0 0 0 -66 0 Z" fill="#5b3a29"/>
+<circle cx="818" cy="303" r="2.4" fill="#17243d"/><circle cx="842" cy="303" r="2.4" fill="#17243d"/>
+<path d="M820 315 q10 9 21 0" stroke="#17243d" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="791" y="336" width="78" height="87" rx="12" fill="#66c4ae"/>
+</g><rect x="858" y="352" width="70" height="14" rx="7" fill="#66c4ae" transform="rotate(18 858 352)"/>
+<rect x="1090" y="470" width="70" height="88" rx="26" fill="#78a6ee"/>
+<rect x="1104" y="500" width="42" height="34" rx="10" fill="#5b8fd4"/>
+<rect x="1112" y="462" width="26" height="18" rx="9" fill="#5b8fd4"/>
+<line x1="1090" y1="558" x2="1160" y2="558" stroke="#17243d" stroke-width="4"/>
+
+</svg>
